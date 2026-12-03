@@ -1,0 +1,136 @@
+panel,series,x,y,unit
+a,core nine counties,2010,470.153,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2010,243.862,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2011,437.215,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2011,228.792,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2012,443.829,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2012,225.67,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2013,536.844,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2013,270.146,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2014,617.922,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2014,318.51,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2015,699.54,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2015,350.486,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2016,762.206,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2016,386.672,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2017,802.827,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2017,417.488,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2018,893.543,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2018,449.889,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2019,898.198,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2019,463.436,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2020,922.357,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2020,485.492,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2021,1033.428,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2021,575.55,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2022,1137.175,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2022,653.028,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2023,1074.061,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2023,623.833,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2024,1109.143,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2024,640.191,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2025,1102.86,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2025,634.829,"ZHVI, thousand US$ (nominal)"
+a,core nine counties,2026,1109.504,"ZHVI, thousand US$ (nominal)"
+a,adjacent six counties,2026,633.723,"ZHVI, thousand US$ (nominal)"
+a,"mean county growth 2010-2019, adjacent",2010-2019,99.76,%
+a,"mean county growth 2010-2019, core",2010-2019,91.51,%
+b,16–34,2010,8.591,% of commuters at 60+ min
+b,35–44,2010,10.822,% of commuters at 60+ min
+b,45–54,2010,9.554,% of commuters at 60+ min
+b,55–64,2010,9.68,% of commuters at 60+ min
+b,65+,2010,8.832,% of commuters at 60+ min
+b,16–34,2011,8.729,% of commuters at 60+ min
+b,35–44,2011,11.346,% of commuters at 60+ min
+b,45–54,2011,11.104,% of commuters at 60+ min
+b,55–64,2011,9.285,% of commuters at 60+ min
+b,65+,2011,8.653,% of commuters at 60+ min
+b,16–34,2012,9.788,% of commuters at 60+ min
+b,35–44,2012,11.957,% of commuters at 60+ min
+b,45–54,2012,12.211,% of commuters at 60+ min
+b,55–64,2012,10.996,% of commuters at 60+ min
+b,65+,2012,8.823,% of commuters at 60+ min
+b,16–34,2013,10.446,% of commuters at 60+ min
+b,35–44,2013,13.336,% of commuters at 60+ min
+b,45–54,2013,12.523,% of commuters at 60+ min
+b,55–64,2013,11.443,% of commuters at 60+ min
+b,65+,2013,8.73,% of commuters at 60+ min
+b,16–34,2014,11.246,% of commuters at 60+ min
+b,35–44,2014,13.516,% of commuters at 60+ min
+b,45–54,2014,13.358,% of commuters at 60+ min
+b,55–64,2014,12.136,% of commuters at 60+ min
+b,65+,2014,10.642,% of commuters at 60+ min
+b,16–34,2015,12.25,% of commuters at 60+ min
+b,35–44,2015,15.098,% of commuters at 60+ min
+b,45–54,2015,14.815,% of commuters at 60+ min
+b,55–64,2015,13.065,% of commuters at 60+ min
+b,65+,2015,9.598,% of commuters at 60+ min
+b,16–34,2016,12.741,% of commuters at 60+ min
+b,35–44,2016,15.63,% of commuters at 60+ min
+b,45–54,2016,14.906,% of commuters at 60+ min
+b,55–64,2016,13.548,% of commuters at 60+ min
+b,65+,2016,11.864,% of commuters at 60+ min
+b,16–34,2017,13.137,% of commuters at 60+ min
+b,35–44,2017,16.717,% of commuters at 60+ min
+b,45–54,2017,15.709,% of commuters at 60+ min
+b,55–64,2017,13.9,% of commuters at 60+ min
+b,65+,2017,12.894,% of commuters at 60+ min
+b,16–34,2018,14.23,% of commuters at 60+ min
+b,35–44,2018,17.385,% of commuters at 60+ min
+b,45–54,2018,16.217,% of commuters at 60+ min
+b,55–64,2018,15.502,% of commuters at 60+ min
+b,65+,2018,13.053,% of commuters at 60+ min
+b,16–34,2019,14.397,% of commuters at 60+ min
+b,35–44,2019,18.458,% of commuters at 60+ min
+b,45–54,2019,16.914,% of commuters at 60+ min
+b,55–64,2019,15.659,% of commuters at 60+ min
+b,65+,2019,12.579,% of commuters at 60+ min
+b,16–34,2021,9.78,% of commuters at 60+ min
+b,35–44,2021,11.416,% of commuters at 60+ min
+b,45–54,2021,11.925,% of commuters at 60+ min
+b,55–64,2021,9.75,% of commuters at 60+ min
+b,65+,2021,9.723,% of commuters at 60+ min
+b,16–34,2022,9.764,% of commuters at 60+ min
+b,35–44,2022,13.331,% of commuters at 60+ min
+b,45–54,2022,12.21,% of commuters at 60+ min
+b,55–64,2022,11.495,% of commuters at 60+ min
+b,65+,2022,9.285,% of commuters at 60+ min
+b,16–34,2023,11.432,% of commuters at 60+ min
+b,35–44,2023,14.15,% of commuters at 60+ min
+b,45–54,2023,13.691,% of commuters at 60+ min
+b,55–64,2023,12.099,% of commuters at 60+ min
+b,65+,2023,12.473,% of commuters at 60+ min
+b,16–34,2024,11.417,% of commuters at 60+ min
+b,35–44,2024,14.825,% of commuters at 60+ min
+b,45–54,2024,14.604,% of commuters at 60+ min
+b,55–64,2024,13.093,% of commuters at 60+ min
+b,65+,2024,10.893,% of commuters at 60+ min
+c,Alameda (core),91.968,11.77,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Contra Costa (core),96.951,9.999,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Marin (core),68.026,11.354,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Merced (adjacent),126.713,6.715,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Napa (core),74.34,0.806,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Sacramento (adjacent),91.518,0.727,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,San Francisco (core),94.036,6.314,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,San Joaquin (adjacent),116.664,8.038,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,San Mateo (core),104.553,6.546,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Santa Clara (core),118.331,5.382,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Santa Cruz (adjacent),66.228,5.289,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Solano (core),105.401,7.723,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Sonoma (core),70.008,-0.271,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,Stanislaus (adjacent),112.929,4.713,"x: home-value growth 2010-2019 %, y: change in 60+ share, points"
+c,least-squares slope per 10 pp growth,,0.388,points; 95% CI -0.769 to 1.544; p=0.479
+d,workers 16+ working from home,2010,5.631,% of workers
+d,workers 16+ working from home,2011,5.726,% of workers
+d,workers 16+ working from home,2012,5.269,% of workers
+d,workers 16+ working from home,2013,5.184,% of workers
+d,workers 16+ working from home,2014,5.377,% of workers
+d,workers 16+ working from home,2015,5.656,% of workers
+d,workers 16+ working from home,2016,6.067,% of workers
+d,workers 16+ working from home,2017,6.247,% of workers
+d,workers 16+ working from home,2018,6.073,% of workers
+d,workers 16+ working from home,2019,6.278,% of workers
+d,workers 16+ working from home,2021,28.055,% of workers
+d,workers 16+ working from home,2022,21.859,% of workers
+d,workers 16+ working from home,2023,17.021,% of workers
+d,workers 16+ working from home,2024,15.584,% of workers

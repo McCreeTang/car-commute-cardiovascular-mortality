@@ -44,3 +44,11 @@ Please cite the manuscript once published, and this repository (https://github.c
 ### Figure 4
 
 Figure 4 is drawn in R (ggplot2 4.0, patchwork, ggtext) by `scripts/national/fig4_source/make_fig4.R` from the CSV files in the same folder, which are extracted from `results/national_plot_tables.parquet`, `results/national_cross_section_models.csv`, `results/national_change_models.csv`, `results/national_matched_contrast.csv` and `results/national_benchmarks.csv`. Run it from the repository root after copying the folder to `fig4_data/`.
+
+### Figures 1, 2, 3, 5, S2 and S3 (redrawn)
+
+`scripts/figures/` holds the scripts that draw the current versions of Figures 1, 2, 3, 5, S2 and S3 from the tables in `results/` and `data_derived/` (Figure 1 also downloads the 2010 TIGER/Line tract and county shapefiles for California). Each script writes a `*_plotted_values.csv` listing every number shown. The shared palette and layout rules are in `manuscript/`. Figure 4 is drawn by `scripts/national/fig4_source/make_fig4.R`.
+
+### Manuscript
+
+`manuscript/manuscript_draft.md` is the manuscript source; `manuscript/build_submission.py` builds the Word and PDF files from it (requires python-docx, reportlab, pypdf). `manuscript/humanizer_change_report.md` records the prose edit (every number and citation verified unchanged).

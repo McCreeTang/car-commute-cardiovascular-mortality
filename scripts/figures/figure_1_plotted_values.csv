@@ -1,0 +1,42 @@
+panel,item,value
+a,n tracts with estimate,2239.0
+a,share of tracts with increase,0.7459
+a,median tract change (pts),3.18
+a,county median change (pts): Alameda,6.64
+a,county median change (pts): Contra Costa,5.52
+a,county median change (pts): Marin,5.43
+a,county median change (pts): Santa Cruz,4.69
+a,county median change (pts): San Joaquin,4.31
+a,county median change (pts): Solano,4.06
+a,county median change (pts): San Benito,3.93
+a,county median change (pts): San Mateo,3.2
+a,county median change (pts): San Francisco,3.2
+a,county median change (pts): Santa Clara,2.71
+a,county median change (pts): Stanislaus,2.64
+a,county median change (pts): Merced,2.21
+a,county median change (pts): Napa,1.72
+a,county median change (pts): Sacramento,1.12
+a,county median change (pts): Sonoma,-0.03
+b,16–34 2010 h/wk,1.653
+b,35–44 2010 h/wk,2.45
+b,45–54 2010 h/wk,2.314
+b,55–64 2010 h/wk,1.772
+b,65+ 2010 h/wk,0.385
+b,16–34 2019 h/wk,2.168
+b,35–44 2019 h/wk,3.046
+b,45–54 2019 h/wk,3.022
+b,55–64 2019 h/wk,2.312
+b,65+ 2019 h/wk,0.577
+b,16–34 change h/wk,0.515
+b,35–44 change h/wk,0.596
+b,45–54 change h/wk,0.708
+b,55–64 change h/wk,0.54
+b,65+ change h/wk,0.191
+c,"generic-sitting (A, U(0,1)) median",7.97
+c,"generic-sitting (A, U(0,1)) lo95",0.39
+c,"generic-sitting (A, U(0,1)) hi95",20.84
+c,driving-specific (E_both) median,147.09
+c,driving-specific (E_both) lo95,-39.14
+c,driving-specific (E_both) hi95,379.5
+c,baseline deaths/yr ages 35+,23515.9
+c,1% of baseline,235.2
