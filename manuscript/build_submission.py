@@ -7,14 +7,14 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-AUTHOR = "[Author name]"; AFFIL = "Independent researcher, [City], California, USA"; EMAIL = "[email]"
+AUTHOR = "McCree Tang"; AFFIL = "Innovative Genomics Institute, University of California, Berkeley, 2151 Berkeley Way, Berkeley, CA 94720, USA"; EMAIL = "jiaqitang0422@berkeley.edu; mccree.tang@gladstone.ucsf.edu"
 def add_runs(par, text, size=11):
     # bold **x**, italic *x*, links [t](url)
     text = re.sub(r'\[([^\]]+)\]\((https?://[^\)]+)\)', lambda m: f"{m.group(1)} ({m.group(2)})" if not m.group(2).startswith('https://doi.org') else m.group(2), text)
     for tok in re.split(r'(\*\*[^*]+\*\*|\*[^*]+\*)', text):
         if not tok: continue
-        if tok.startswith('**'): r = par.add_run(tok[2:-2]); r.bold = True
-        elif tok.startswith('*'): r = par.add_run(tok[1:-1]); r.italic = True
+        if re.fullmatch(r'\*\*[^*]+\*\*', tok): r = par.add_run(tok[2:-2]); r.bold = True
+        elif re.fullmatch(r'\*[^*]+\*', tok): r = par.add_run(tok[1:-1]); r.italic = True
         else: r = par.add_run(tok)
         r.font.size = Pt(size)
 def md_table(doc, lines, size=9):

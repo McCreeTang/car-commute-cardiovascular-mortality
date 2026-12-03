@@ -4,7 +4,7 @@ Code, derived data and analysis reports for the manuscript:
 
 > Car-commute time and cardiovascular mortality: a San Francisco Bay Area burden model and a national county comparison
 
-Author: [Author name], Independent researcher, [City], California, USA. Correspondence: [email].
+Author: McCree Tang, Innovative Genomics Institute, University of California, Berkeley, 2151 Berkeley Way, Berkeley, CA 94720, USA. Correspondence: jiaqitang0422@berkeley.edu; mccree.tang@gladstone.ucsf.edu.
 
 ## What is here
 

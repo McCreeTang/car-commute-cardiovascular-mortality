@@ -1,8 +1,8 @@
 # Car-commute time and cardiovascular mortality: a San Francisco Bay Area burden model and a national county comparison
 
-[Author name]¹
+McCree Tang¹
 
-¹ Independent researcher, [City], California, USA. Correspondence: [email]
+¹ Innovative Genomics Institute, University of California, Berkeley, 2151 Berkeley Way, Berkeley, CA 94720, USA. Correspondence: jiaqitang0422@berkeley.edu; mccree.tang@gladstone.ucsf.edu
 
 ## Highlights
 
@@ -200,7 +200,7 @@ Bay Area commutes lengthened by nearly six minutes each way in the decade to 201
 
 **Declaration of generative AI use.** [Author to complete after reading the journal's current policy.] An AI research assistant was used under the author's direction for literature retrieval, data acquisition, statistical analysis code, figure production and drafting of this manuscript. The author reviewed the methods, results and text and takes full responsibility for the content.
 
-**Author contributions.** [Author name]: conceptualisation, supervision of analysis, interpretation, review and editing.
+**Author contributions.** McCree Tang: conceptualisation, supervision of analysis, interpretation, review and editing.
 
 ## References
 
